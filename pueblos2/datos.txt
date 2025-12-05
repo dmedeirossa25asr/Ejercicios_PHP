@@ -1,0 +1,3 @@
+Donostia,Guipuzcoa,Sí,Bus,Casa Cultura|Cine
+Donostia,Guipuzcoa,Sí,Bus,Casa Cultura|Cine
+Sebastian,Guipuzcoa,No,Tren|Topo|Metro,

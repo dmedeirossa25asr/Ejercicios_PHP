@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pueblo html</title>
+</head>
+<body>
+<h2>DATOS DEL PUEBLO</h2>
+    <form action="datospueblo.php" method="POST">
+        Introducir nombre: <input type="text" name="nombre"><br></br>
+        Introducir provincia: <input type="text" name="provincia"><br></br>
+        Playa: 
+            <input type="radio" name="playa" value="Sí"> Si
+            <input type="radio" name="playa" value="No"> No<br>
+        Transporte: 
+        <input type="checkbox" name="transporte[]" value="Bus"> Bus
+        <input type="checkbox" name="transporte[]" value="Tren"> Tren
+        <input type="checkbox" name="transporte[]" value="Topo"> Topo
+        <input type="checkbox" name="transporte[]" value="Metro"> Metro
+        <br>
+
+        Servicios: 
+        <select name="servicios[]" multiple>
+            <option value="Polideportivo">Polideportivo</option>
+            <option value="Casa Cultura">Casa Cultura</option>
+            <option value="Cine">Cine</option>
+            <option value="Biblioteca">Biblioteca</option>
+        </select>
+        <br></br>
+
+        <input type="submit" name="btn" value="Enviar datos">
+        <input type="submit" name="btn" value="Pueblos registrados">
+        <input type="submit" name="btn" value="Estadisticas">
+    </form>
+</body>
+</html>
