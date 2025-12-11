@@ -5,9 +5,10 @@ error_reporting(E_ALL);
 
 require "conexion.php";
 $con=connexion();
+
 $sql="SELECT titulo, texto, categoria, fecha, imagen FROM inmuebles ORDER BY fecha asc";
-$res=mysqli_query($con, $sql);
-$nfilas = mysqli_num_rows($res);
+$res=mysqli_query($con, $sql); // ejecuta la consulta en la bd
+$nfilas = mysqli_num_rows($res); // devuelve las filas
 echo "<h1>Consulta de INMUEBLES</h1>";
 if ($nfilas>0){
     echo "<table border='1'>" . "<tr>
@@ -29,6 +30,7 @@ if ($nfilas>0){
         } else {
             echo "<td></td>";
         }
+        echo "</tr>";
     }
     echo "</table><br>";
 }

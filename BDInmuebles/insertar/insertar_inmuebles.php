@@ -24,4 +24,4 @@ error_reporting(E_ALL);
 </form>
 
 <br>
-<a href="inmuebles.html">Página Principal</a>
+<a href="../inmuebles.html">Página Principal</a>
